@@ -28,7 +28,6 @@ Forward mapping leaves empty (black) pixels when scaling up. Inverse mapping fil
 ## Files
 
 - `image_processing.ipynb`: all code and results
-- `report.pdf`: write-up with figures and analysis
 - `outputs/`: every generated image
 - Input images (`coffee.png`, `einstein.bmp`, `marilyn.bmp`, `noisy_cameraman.tif`, `circles.png`) are in the repo root so the notebook runs as is.
 
